@@ -45,6 +45,11 @@ This project is being developed using an iterative approach. Therefore, now rele
  * Implemented entirely clientside
  * all data is loaded at the start, client filters through that.
 
+### Bubbleset Thumbnail Selection/Filtering
+ * Implemented on top of the already finished Erudit maps (may be a bit hacky)
+ * The general idea is there are 6 miniature google maps at the bottom of the page
+    * 
+
 * * *
 
 ## Project Structure
